@@ -1,0 +1,11 @@
+# The GPU for the API container. test_docker_image.sh adds this file to
+# docker-compose.yml unless GPU_ID=none (an API that runs on CPU).
+services:
+  api:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ["${GPU_ID:-0}"]
+              capabilities: [gpu]

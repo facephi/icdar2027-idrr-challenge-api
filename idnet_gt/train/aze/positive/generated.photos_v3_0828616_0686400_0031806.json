@@ -1,0 +1,408 @@
+{
+  "template": "aze",
+  "blocks": [
+    {
+      "id": 35,
+      "box": [
+        648,
+        152,
+        94,
+        30
+      ],
+      "text": "Tip/Type"
+    },
+    {
+      "id": 36,
+      "box": [
+        908,
+        148,
+        292,
+        29
+      ],
+      "text": "Ölkənin kodu/Code of State"
+    },
+    {
+      "id": 37,
+      "box": [
+        1387,
+        146,
+        334,
+        30
+      ],
+      "text": "Pasportun nömrəsi/Passport No"
+    },
+    {
+      "id": 38,
+      "box": [
+        656,
+        197,
+        55,
+        32
+      ],
+      "text": "PP"
+    },
+    {
+      "id": 39,
+      "box": [
+        918,
+        197,
+        86,
+        32
+      ],
+      "text": "AZE"
+    },
+    {
+      "id": 40,
+      "box": [
+        1397,
+        197,
+        229,
+        32
+      ],
+      "text": "C90823683"
+    },
+    {
+      "id": 41,
+      "box": [
+        648,
+        248,
+        169,
+        31
+      ],
+      "text": "Soyadı/Surname"
+    },
+    {
+      "id": 42,
+      "box": [
+        653,
+        294,
+        124,
+        32
+      ],
+      "text": "ANAR"
+    },
+    {
+      "id": 43,
+      "box": [
+        653,
+        356,
+        124,
+        32
+      ],
+      "text": "ANAR"
+    },
+    {
+      "id": 44,
+      "box": [
+        648,
+        410,
+        435,
+        30
+      ],
+      "text": "Adı, atasının adı/Given name, patronymic"
+    },
+    {
+      "id": 45,
+      "box": [
+        656,
+        456,
+        215,
+        32
+      ],
+      "text": "RƏSULOV"
+    },
+    {
+      "id": 46,
+      "box": [
+        656,
+        519,
+        211,
+        32
+      ],
+      "text": "RASULOV"
+    },
+    {
+      "id": 47,
+      "box": [
+        648,
+        573,
+        254,
+        31
+      ],
+      "text": "Vətəndaşlığı/Nationality"
+    },
+    {
+      "id": 48,
+      "box": [
+        653,
+        623,
+        592,
+        32
+      ],
+      "text": "AZƏRBAYCAN/AZERBAIJAN"
+    },
+    {
+      "id": 49,
+      "box": [
+        648,
+        677,
+        316,
+        33
+      ],
+      "text": "Doğulduğu tarix/Date of birth"
+    },
+    {
+      "id": 50,
+      "box": [
+        655,
+        723,
+        221,
+        32
+      ],
+      "text": "01.01.1993"
+    },
+    {
+      "id": 51,
+      "box": [
+        648,
+        772,
+        304,
+        32
+      ],
+      "text": "Doğulduğu yer/Place of birth"
+    },
+    {
+      "id": 52,
+      "box": [
+        653,
+        819,
+        404,
+        32
+      ],
+      "text": "AZƏRBAYCAN/AZE"
+    },
+    {
+      "id": 53,
+      "box": [
+        648,
+        877,
+        289,
+        27
+      ],
+      "text": "Verilmə tarixi/Date of issue"
+    },
+    {
+      "id": 54,
+      "box": [
+        655,
+        922,
+        221,
+        32
+      ],
+      "text": "05.08.2024"
+    },
+    {
+      "id": 55,
+      "box": [
+        648,
+        972,
+        414,
+        31
+      ],
+      "text": "Pasportu verən orqan/Issuing authority"
+    },
+    {
+      "id": 56,
+      "box": [
+        656,
+        1011.8,
+        509,
+        50.2
+      ],
+      "text": "DAXILI İŞLƏR NAZIRLIYI"
+    },
+    {
+      "id": 57,
+      "box": [
+        656,
+        1083,
+        714,
+        32
+      ],
+      "text": "MINISTRY OF INTERNAL AFFAIRS"
+    },
+    {
+      "id": 58,
+      "box": [
+        1046,
+        675,
+        427,
+        29
+      ],
+      "text": "Fərdi identifikasiya nömrəsi/Personal No"
+    },
+    {
+      "id": 59,
+      "box": [
+        1052,
+        723,
+        174,
+        32
+      ],
+      "text": "03IFHY5"
+    },
+    {
+      "id": 60,
+      "box": [
+        1048,
+        875,
+        354,
+        31
+      ],
+      "text": "Etibarlılıq müddəti/Date of expiry"
+    },
+    {
+      "id": 61,
+      "box": [
+        1054,
+        922,
+        221,
+        32
+      ],
+      "text": "04.08.2034"
+    },
+    {
+      "id": 62,
+      "box": [
+        1537,
+        673,
+        98,
+        29
+      ],
+      "text": "Cinsi/Sex"
+    },
+    {
+      "id": 63,
+      "box": [
+        1549,
+        722,
+        74,
+        32
+      ],
+      "text": "K/M"
+    }
+  ],
+  "relations": [
+    {
+      "labels": [
+        35
+      ],
+      "values": [
+        38
+      ]
+    },
+    {
+      "labels": [
+        36
+      ],
+      "values": [
+        39
+      ]
+    },
+    {
+      "labels": [
+        37
+      ],
+      "values": [
+        40
+      ]
+    },
+    {
+      "labels": [
+        41
+      ],
+      "values": [
+        42,
+        43
+      ]
+    },
+    {
+      "labels": [
+        44
+      ],
+      "values": [
+        45,
+        46
+      ]
+    },
+    {
+      "labels": [
+        47
+      ],
+      "values": [
+        48
+      ]
+    },
+    {
+      "labels": [
+        49
+      ],
+      "values": [
+        50
+      ]
+    },
+    {
+      "labels": [
+        58
+      ],
+      "values": [
+        59
+      ]
+    },
+    {
+      "labels": [
+        62
+      ],
+      "values": [
+        63
+      ]
+    },
+    {
+      "labels": [
+        51
+      ],
+      "values": [
+        52
+      ]
+    },
+    {
+      "labels": [
+        53
+      ],
+      "values": [
+        54
+      ]
+    },
+    {
+      "labels": [
+        60
+      ],
+      "values": [
+        61
+      ]
+    },
+    {
+      "labels": [
+        55
+      ],
+      "values": [
+        56,
+        57
+      ]
+    }
+  ],
+  "image": {
+    "width": 2167,
+    "height": 1525
+  }
+}

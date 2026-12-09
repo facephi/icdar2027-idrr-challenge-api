@@ -1,0 +1,49 @@
+# FALLBACK build on the official vLLM image (~32 GB unpacked, over the 20 GB
+# disk limit); the default ../Dockerfile is the slim build. From the repo root:
+#   docker build -f docker/Dockerfile.vllm-official -t kvrel-baseline .
+FROM vllm/vllm-openai:v0.11.0
+
+# 1) weights: downloaded at BUILD time (the run is offline). Pin a commit sha of
+#    https://huggingface.co/rednote-hilab/dots.ocr with --build-arg DOTS_REVISION=<sha>;
+#    the resolved sha is written to /models/DotsOCR/REVISION either way.
+#    The folder name must not contain periods.
+ARG DOTS_REVISION=main
+COPY docker/fetch_weights.py /tmp/fetch_weights.py
+RUN python3 /tmp/fetch_weights.py "${DOTS_REVISION}" /models/DotsOCR \
+    && rm -rf /root/.cache/huggingface /tmp/fetch_weights.py
+
+# 2) the baseline code (vLLM itself comes from the base image, so no [ocr] extra).
+#    The relation model runs on the CPU: xgboost-cpu is the same library without
+#    the CUDA build (~0.3 GB smaller), pinned to the version the shipped model was
+#    trained with. It is a different distribution name from the "xgboost" that
+#    pyproject.toml lists, so the package goes in with --no-deps and the other
+#    dependencies (keep in sync with pyproject.toml) are listed here.
+WORKDIR /opt/kvrel
+COPY pyproject.toml README.md ./
+COPY src ./src
+RUN python3 -m pip install --no-cache-dir "xgboost-cpu==3.4.1" "numpy>=1.26" "scipy>=1.11" \
+        "rapidfuzz>=3.0" "pillow>=10" \
+    && python3 -m pip install --no-cache-dir --no-deps . \
+    && python3 -c "import xgboost, kvrel.relations; print('xgboost', xgboost.__version__)" \
+    && kvrel --help > /dev/null
+
+# 3) the trained relation model (kvrel train --out relation_model); without one,
+#    predict writes blocks only
+COPY relation_model /models/kvrel
+RUN python3 -c "from pathlib import Path; from kvrel.relations import RelationModel; \
+p = Path('/models/kvrel'); \
+print('relation model:', RelationModel.load(p).info if (p / 'meta.json').exists() else 'none (blocks only)')"
+
+# 4) run fully offline: no hub lookups, no telemetry, no usage stats
+ENV HF_HUB_OFFLINE=1 \
+    TRANSFORMERS_OFFLINE=1 \
+    HF_DATASETS_OFFLINE=1 \
+    HF_HUB_DISABLE_TELEMETRY=1 \
+    VLLM_NO_USAGE_STATS=1 \
+    DO_NOT_TRACK=1 \
+    PYTHONUNBUFFERED=1
+
+# the base image starts the OpenAI server; serve the competition API instead
+EXPOSE 8001
+ENTRYPOINT []
+CMD ["kvrel", "serve", "--port", "8001", "--model-dir", "/models/DotsOCR", "--relation-model", "/models/kvrel"]

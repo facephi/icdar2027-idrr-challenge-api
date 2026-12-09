@@ -1,0 +1,22 @@
+# only pyproject.toml, README.md, src/, docker/ and relation_model/ go into the image
+.git
+.venv
+**/__pycache__
+*.egg-info
+.pytest_cache
+build
+dist
+data
+runs
+models
+predictions
+samples
+out
+ocr_out
+tests
+scripts
+smoke_out
+template
+organizers
+worker_out
+*.tgz

@@ -1,0 +1,319 @@
+{
+  "template": "alb",
+  "blocks": [
+    {
+      "id": 5,
+      "box": [
+        702,
+        204,
+        290,
+        27
+      ],
+      "text": "mbiemri/surname"
+    },
+    {
+      "id": 6,
+      "box": [
+        706,
+        255,
+        172,
+        53
+      ],
+      "text": "Ismail"
+    },
+    {
+      "id": 7,
+      "box": [
+        702,
+        323,
+        273,
+        37
+      ],
+      "text": "emri/given name"
+    },
+    {
+      "id": 8,
+      "box": [
+        704,
+        372,
+        152,
+        47
+      ],
+      "text": "Bushi"
+    },
+    {
+      "id": 9,
+      "box": [
+        702,
+        441,
+        331,
+        38.3
+      ],
+      "text": "shtetësia/nationality"
+    },
+    {
+      "id": 10,
+      "box": [
+        696.4,
+        491,
+        538,
+        62
+      ],
+      "text": "Shqiptare/Albanian"
+    },
+    {
+      "id": 11,
+      "box": [
+        701,
+        562,
+        401,
+        38
+      ],
+      "text": "vendlindja/place of birth"
+    },
+    {
+      "id": 12,
+      "box": [
+        703,
+        611,
+        381,
+        59
+      ],
+      "text": "Shkodër, ALB"
+    },
+    {
+      "id": 13,
+      "box": [
+        702,
+        681,
+        381,
+        37
+      ],
+      "text": "datëlindja/date of birth"
+    },
+    {
+      "id": 14,
+      "box": [
+        702,
+        725,
+        323,
+        52
+      ],
+      "text": "28-12-1993"
+    },
+    {
+      "id": 15,
+      "box": [
+        702,
+        802,
+        466,
+        30
+      ],
+      "text": "data e lëshimit/date of issue"
+    },
+    {
+      "id": 16,
+      "box": [
+        703,
+        853,
+        322,
+        48
+      ],
+      "text": "31-01-2023"
+    },
+    {
+      "id": 17,
+      "box": [
+        702,
+        922,
+        456,
+        36
+      ],
+      "text": "autoriteti lëshues/authority"
+    },
+    {
+      "id": 18,
+      "box": [
+        704,
+        975,
+        88,
+        46
+      ],
+      "text": "MB"
+    },
+    {
+      "id": 19,
+      "box": [
+        1454,
+        443,
+        394,
+        36
+      ],
+      "text": "nr. letërnjoftim/card no."
+    },
+    {
+      "id": 20,
+      "box": [
+        1460,
+        492,
+        322,
+        47
+      ],
+      "text": "FK3704976"
+    },
+    {
+      "id": 21,
+      "box": [
+        1452,
+        683,
+        152,
+        35
+      ],
+      "text": "gjinia/sex"
+    },
+    {
+      "id": 22,
+      "box": [
+        1460,
+        739,
+        44,
+        46
+      ],
+      "text": "M"
+    },
+    {
+      "id": 23,
+      "box": [
+        1454,
+        802,
+        498,
+        37
+      ],
+      "text": "data e skadimit/date of expiry"
+    },
+    {
+      "id": 24,
+      "box": [
+        1458,
+        850,
+        322,
+        47
+      ],
+      "text": "30-01-2033"
+    },
+    {
+      "id": 25,
+      "box": [
+        1454,
+        920,
+        410,
+        38
+      ],
+      "text": "nr. personal/personal no."
+    },
+    {
+      "id": 26,
+      "box": [
+        1460,
+        973,
+        369,
+        48
+      ],
+      "text": "R13317957C"
+    }
+  ],
+  "relations": [
+    {
+      "labels": [
+        5
+      ],
+      "values": [
+        6
+      ]
+    },
+    {
+      "labels": [
+        7
+      ],
+      "values": [
+        8
+      ]
+    },
+    {
+      "labels": [
+        9
+      ],
+      "values": [
+        10
+      ]
+    },
+    {
+      "labels": [
+        11
+      ],
+      "values": [
+        12
+      ]
+    },
+    {
+      "labels": [
+        13
+      ],
+      "values": [
+        14
+      ]
+    },
+    {
+      "labels": [
+        15
+      ],
+      "values": [
+        16
+      ]
+    },
+    {
+      "labels": [
+        17
+      ],
+      "values": [
+        18
+      ]
+    },
+    {
+      "labels": [
+        19
+      ],
+      "values": [
+        20
+      ]
+    },
+    {
+      "labels": [
+        21
+      ],
+      "values": [
+        22
+      ]
+    },
+    {
+      "labels": [
+        23
+      ],
+      "values": [
+        24
+      ]
+    },
+    {
+      "labels": [
+        25
+      ],
+      "values": [
+        26
+      ]
+    }
+  ],
+  "image": {
+    "width": 2167,
+    "height": 1360
+  }
+}

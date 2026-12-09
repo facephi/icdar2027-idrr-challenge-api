@@ -1,0 +1,414 @@
+{
+  "template": "srb",
+  "blocks": [
+    {
+      "id": 5,
+      "box": [
+        661.5,
+        169,
+        173.5,
+        28
+      ],
+      "text": "Тип / Type / Type"
+    },
+    {
+      "id": 6,
+      "box": [
+        663,
+        209,
+        26,
+        33
+      ],
+      "text": "P"
+    },
+    {
+      "id": 7,
+      "box": [
+        660,
+        255,
+        274,
+        27
+      ],
+      "text": "Презиме / Surname / Nom"
+    },
+    {
+      "id": 8,
+      "box": [
+        663,
+        294,
+        221,
+        33
+      ],
+      "text": "KATARINA"
+    },
+    {
+      "id": 9,
+      "box": [
+        660,
+        341,
+        284,
+        27
+      ],
+      "text": "Име / Given name / Prénom"
+    },
+    {
+      "id": 10,
+      "box": [
+        659,
+        371,
+        330,
+        49
+      ],
+      "text": "STANIMIROVIĆ"
+    },
+    {
+      "id": 11,
+      "box": [
+        659,
+        428,
+        424,
+        33
+      ],
+      "text": "Држављанство / Nationality / Nationalité"
+    },
+    {
+      "id": 12,
+      "box": [
+        659,
+        463,
+        193,
+        39
+      ],
+      "text": "SRPSKO"
+    },
+    {
+      "id": 13,
+      "box": [
+        658,
+        513,
+        510,
+        32
+      ],
+      "text": "Датум рођења / Date of birth / Date de naissance"
+    },
+    {
+      "id": 14,
+      "box": [
+        658,
+        549,
+        231,
+        42
+      ],
+      "text": "27.07.1989"
+    },
+    {
+      "id": 15,
+      "box": [
+        659,
+        601.5,
+        163,
+        28.5
+      ],
+      "text": "Пол / Sex / Sexe"
+    },
+    {
+      "id": 16,
+      "box": [
+        660,
+        631,
+        92,
+        42
+      ],
+      "text": "Ž / F"
+    },
+    {
+      "id": 17,
+      "box": [
+        922,
+        169.5,
+        183,
+        28.5
+      ],
+      "text": "Код / Code / Code"
+    },
+    {
+      "id": 18,
+      "box": [
+        941,
+        204,
+        93,
+        41
+      ],
+      "text": "SRB"
+    },
+    {
+      "id": 19,
+      "box": [
+        913,
+        602,
+        618,
+        31
+      ],
+      "text": "Место и држава рођења / Place of birth / Lieu de naissance"
+    },
+    {
+      "id": 20,
+      "box": [
+        938,
+        633,
+        639,
+        47
+      ],
+      "text": "ŠABAC, REPLUBLIKA SRBIJA"
+    },
+    {
+      "id": 21,
+      "box": [
+        658,
+        687,
+        472,
+        32
+      ],
+      "text": "Пребивалиште / Place of residence / Domicile"
+    },
+    {
+      "id": 22,
+      "box": [
+        658,
+        723,
+        612,
+        45
+      ],
+      "text": "NOVI BEOGRAD, BEOGRAD"
+    },
+    {
+      "id": 23,
+      "box": [
+        663,
+        768,
+        607,
+        45
+      ],
+      "text": "UTOPIJA BB"
+    },
+    {
+      "id": 24,
+      "box": [
+        658,
+        818,
+        313,
+        30
+      ],
+      "text": "Издат од / Authority / Autorité"
+    },
+    {
+      "id": 25,
+      "box": [
+        660,
+        857,
+        1090,
+        46
+      ],
+      "text": "MUP REPUBLIKE SRBIJE, PU ZA GRAD BEOGRAD"
+    },
+    {
+      "id": 26,
+      "box": [
+        658,
+        905,
+        535.5,
+        31
+      ],
+      "text": "Датум издавања / Date of issue / Date de délivrance"
+    },
+    {
+      "id": 27,
+      "box": [
+        658,
+        941,
+        232,
+        42
+      ],
+      "text": "17.12.2020"
+    },
+    {
+      "id": 28,
+      "box": [
+        658,
+        990,
+        443,
+        32
+      ],
+      "text": "Важи до / Date of expiry / Date d'échéance"
+    },
+    {
+      "id": 29,
+      "box": [
+        660,
+        1034,
+        229,
+        38
+      ],
+      "text": "17.12.2030"
+    },
+    {
+      "id": 31,
+      "box": [
+        1377.5,
+        173.4,
+        439.5,
+        29.6
+      ],
+      "text": "Бр. пасоша / Passport No / Nº du passeport"
+    },
+    {
+      "id": 32,
+      "box": [
+        1392,
+        209,
+        226,
+        33
+      ],
+      "text": "935460992"
+    },
+    {
+      "id": 33,
+      "box": [
+        1371.8,
+        516,
+        346.7,
+        31
+      ],
+      "text": "ЈМБГ / Personal No / Nº personnel"
+    },
+    {
+      "id": 34,
+      "box": [
+        1388,
+        549,
+        336,
+        40
+      ],
+      "text": "5382454958759"
+    }
+  ],
+  "relations": [
+    {
+      "labels": [
+        5
+      ],
+      "values": [
+        6
+      ]
+    },
+    {
+      "labels": [
+        17
+      ],
+      "values": [
+        18
+      ]
+    },
+    {
+      "labels": [
+        31
+      ],
+      "values": [
+        32
+      ]
+    },
+    {
+      "labels": [
+        7
+      ],
+      "values": [
+        8
+      ]
+    },
+    {
+      "labels": [
+        9
+      ],
+      "values": [
+        10
+      ]
+    },
+    {
+      "labels": [
+        11
+      ],
+      "values": [
+        12
+      ]
+    },
+    {
+      "labels": [
+        13
+      ],
+      "values": [
+        14
+      ]
+    },
+    {
+      "labels": [
+        15
+      ],
+      "values": [
+        16
+      ]
+    },
+    {
+      "labels": [
+        33
+      ],
+      "values": [
+        34
+      ]
+    },
+    {
+      "labels": [
+        19
+      ],
+      "values": [
+        20
+      ]
+    },
+    {
+      "labels": [
+        21
+      ],
+      "values": [
+        22,
+        23
+      ]
+    },
+    {
+      "labels": [
+        24
+      ],
+      "values": [
+        25
+      ]
+    },
+    {
+      "labels": [
+        26
+      ],
+      "values": [
+        27
+      ]
+    },
+    {
+      "labels": [
+        28
+      ],
+      "values": [
+        29
+      ]
+    }
+  ],
+  "image": {
+    "width": 2163,
+    "height": 1488
+  }
+}

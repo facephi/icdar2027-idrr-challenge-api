@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kvrel"
+version = "0.1.0"
+description = "Reference baseline for key:value relation extraction between text blocks on identity documents"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+# the core (scorer, format check, converter, block builder, evaluation client)
+# stays light: no GPU, no XGBoost
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "rapidfuzz>=3.0",
+    "pillow>=10",
+]
+
+[project.optional-dependencies]
+# the relation model (training and prediction)
+model = ["xgboost>=2.0"]
+# the OCR step (GPU): dots.ocr is supported natively by vLLM since 0.11.0
+ocr = ["vllm==0.11.0"]
+# the competition API around the baseline (kvrel serve)
+serve = ["fastapi>=0.110", "python-multipart>=0.0.9", "uvicorn>=0.29"]
+dev = ["pytest>=7", "xgboost>=2.0", "fastapi>=0.110", "python-multipart>=0.0.9",
+       "uvicorn>=0.29", "httpx>=0.27"]
+
+[project.scripts]
+kvrel = "kvrel.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

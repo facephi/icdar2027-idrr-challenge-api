@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+# local data and outputs never go in the repo
+data/
+runs/
+models/
+predictions/
+*.bundle
+# trained model files are added deliberately (git add -f) when a model ships
+relation_model/*.json
+smoke_out/
+worker_out/
+*.tgz
+samples/images/
+samples/gt/
+eval_runs/

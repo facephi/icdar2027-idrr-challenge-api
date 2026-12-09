@@ -1,0 +1,122 @@
+{
+  "alb": {
+    "url": "https://zenodo.org/api/records/10611634/files/alb.zip/content",
+    "record": "10611634",
+    "file": "alb.zip",
+    "folder": "alb"
+  },
+  "az": {
+    "url": "https://zenodo.org/api/records/10573853/files/az.zip/content",
+    "record": "10573853",
+    "file": "az.zip",
+    "folder": "arizona_dl"
+  },
+  "aze": {
+    "url": "https://zenodo.org/api/records/10602369/files/aze.zip/content",
+    "record": "10602369",
+    "file": "aze.zip",
+    "folder": "aze"
+  },
+  "ca": {
+    "url": "https://zenodo.org/api/records/10570622/files/california.zip/content",
+    "record": "10570622",
+    "file": "california.zip",
+    "folder": "california_dl"
+  },
+  "dc": {
+    "url": "https://zenodo.org/api/records/10574215/files/dc.zip/content",
+    "record": "10574215",
+    "file": "dc.zip",
+    "folder": "washingtondc_dl"
+  },
+  "esp": {
+    "url": "https://zenodo.org/api/records/10611634/files/esp.zip/content",
+    "record": "10611634",
+    "file": "esp.zip",
+    "folder": "esp"
+  },
+  "est": {
+    "url": "https://zenodo.org/api/records/10611634/files/est.zip/content",
+    "record": "10611634",
+    "file": "est.zip",
+    "folder": "est"
+  },
+  "fin": {
+    "url": "https://zenodo.org/api/records/10602369/files/fin.zip/content",
+    "record": "10602369",
+    "file": "fin.zip",
+    "folder": "fin"
+  },
+  "grc": {
+    "url": "https://zenodo.org/api/records/10602369/files/grc.zip/content",
+    "record": "10602369",
+    "file": "grc.zip",
+    "folder": "grc"
+  },
+  "lva": {
+    "url": "https://zenodo.org/api/records/10570622/files/lva.zip/content",
+    "record": "10570622",
+    "file": "lva.zip",
+    "folder": "lva"
+  },
+  "nc": {
+    "url": "https://zenodo.org/api/records/10573853/files/nc.zip/content",
+    "record": "10573853",
+    "file": "nc.zip",
+    "folder": "northcarolina_dl"
+  },
+  "nv": {
+    "url": "https://zenodo.org/api/records/10574073/files/nv.zip/content",
+    "record": "10574073",
+    "file": "nv.zip",
+    "folder": "nevada_dl"
+  },
+  "pa": {
+    "url": "https://zenodo.org/api/records/10574012/files/pa.zip/content",
+    "record": "10574012",
+    "file": "pa.zip",
+    "folder": "pennsylvania_dl"
+  },
+  "rus": {
+    "url": "https://zenodo.org/api/records/10570622/files/rus.zip/content",
+    "record": "10570622",
+    "file": "rus.zip",
+    "folder": "rus"
+  },
+  "sd": {
+    "url": "https://zenodo.org/api/records/10574172/files/sd.zip/content",
+    "record": "10574172",
+    "file": "sd.zip",
+    "folder": "southdakota_dl"
+  },
+  "srb": {
+    "url": "https://zenodo.org/api/records/10602369/files/srb.zip/content",
+    "record": "10602369",
+    "file": "srb.zip",
+    "folder": "srb"
+  },
+  "svk": {
+    "url": "https://zenodo.org/api/records/10570622/files/svk.zip/content",
+    "record": "10570622",
+    "file": "svk.zip",
+    "folder": "svk"
+  },
+  "ut": {
+    "url": "https://zenodo.org/api/records/10574172/files/ut.zip/content",
+    "record": "10574172",
+    "file": "ut.zip",
+    "folder": "utah_dl"
+  },
+  "wi": {
+    "url": "https://zenodo.org/api/records/10574073/files/wi.zip/content",
+    "record": "10574073",
+    "file": "wi.zip",
+    "folder": "wisconsin_dl"
+  },
+  "wv": {
+    "url": "https://zenodo.org/api/records/10574215/files/wv.zip/content",
+    "record": "10574215",
+    "file": "wv.zip",
+    "folder": "westvirginia_dl"
+  }
+}

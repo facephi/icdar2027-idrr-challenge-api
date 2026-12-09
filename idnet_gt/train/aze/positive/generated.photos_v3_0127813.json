@@ -1,0 +1,408 @@
+{
+  "template": "aze",
+  "blocks": [
+    {
+      "id": 4,
+      "box": [
+        648,
+        152,
+        94,
+        30
+      ],
+      "text": "Tip/Type"
+    },
+    {
+      "id": 5,
+      "box": [
+        908,
+        148,
+        292,
+        29
+      ],
+      "text": "Ölkənin kodu/Code of State"
+    },
+    {
+      "id": 6,
+      "box": [
+        1387,
+        146,
+        334,
+        30
+      ],
+      "text": "Pasportun nömrəsi/Passport No"
+    },
+    {
+      "id": 7,
+      "box": [
+        656,
+        197,
+        55,
+        32
+      ],
+      "text": "PP"
+    },
+    {
+      "id": 8,
+      "box": [
+        918,
+        197,
+        86,
+        32
+      ],
+      "text": "AZE"
+    },
+    {
+      "id": 9,
+      "box": [
+        1398,
+        197,
+        218,
+        32
+      ],
+      "text": "U42144511"
+    },
+    {
+      "id": 10,
+      "box": [
+        648,
+        248,
+        169,
+        31
+      ],
+      "text": "Soyadı/Surname"
+    },
+    {
+      "id": 11,
+      "box": [
+        653,
+        294,
+        153,
+        32
+      ],
+      "text": "AYNUR"
+    },
+    {
+      "id": 12,
+      "box": [
+        653,
+        356,
+        153,
+        32
+      ],
+      "text": "AYNUR"
+    },
+    {
+      "id": 13,
+      "box": [
+        648,
+        410,
+        435,
+        30
+      ],
+      "text": "Adı, atasının adı/Given name, patronymic"
+    },
+    {
+      "id": 14,
+      "box": [
+        656,
+        456,
+        274,
+        32
+      ],
+      "text": "MƏMMƏDOV"
+    },
+    {
+      "id": 15,
+      "box": [
+        656,
+        519,
+        266,
+        32
+      ],
+      "text": "MAMMADOV"
+    },
+    {
+      "id": 16,
+      "box": [
+        648,
+        573,
+        254,
+        31
+      ],
+      "text": "Vətəndaşlığı/Nationality"
+    },
+    {
+      "id": 17,
+      "box": [
+        653,
+        623,
+        592,
+        32
+      ],
+      "text": "AZƏRBAYCAN/AZERBAIJAN"
+    },
+    {
+      "id": 18,
+      "box": [
+        648,
+        677,
+        316,
+        33
+      ],
+      "text": "Doğulduğu tarix/Date of birth"
+    },
+    {
+      "id": 19,
+      "box": [
+        658,
+        723,
+        218,
+        32
+      ],
+      "text": "10.07.2000"
+    },
+    {
+      "id": 20,
+      "box": [
+        1046,
+        675,
+        427,
+        29
+      ],
+      "text": "Fərdi identifikasiya nömrəsi/Personal No"
+    },
+    {
+      "id": 21,
+      "box": [
+        1051,
+        723,
+        204,
+        32
+      ],
+      "text": "ZR14M5G"
+    },
+    {
+      "id": 22,
+      "box": [
+        1537,
+        673,
+        98,
+        29
+      ],
+      "text": "Cinsi/Sex"
+    },
+    {
+      "id": 23,
+      "box": [
+        1548,
+        722,
+        71,
+        34
+      ],
+      "text": "Q/F"
+    },
+    {
+      "id": 24,
+      "box": [
+        648,
+        772,
+        304,
+        32
+      ],
+      "text": "Doğulduğu yer/Place of birth"
+    },
+    {
+      "id": 25,
+      "box": [
+        653,
+        819,
+        404,
+        32
+      ],
+      "text": "AZƏRBAYCAN/AZE"
+    },
+    {
+      "id": 26,
+      "box": [
+        648,
+        877,
+        289,
+        27
+      ],
+      "text": "Verilmə tarixi/Date of issue"
+    },
+    {
+      "id": 27,
+      "box": [
+        655,
+        922,
+        221,
+        32
+      ],
+      "text": "26.08.2024"
+    },
+    {
+      "id": 28,
+      "box": [
+        1048,
+        875,
+        354,
+        31
+      ],
+      "text": "Etibarlılıq müddəti/Date of expiry"
+    },
+    {
+      "id": 29,
+      "box": [
+        1054,
+        922,
+        221,
+        32
+      ],
+      "text": "25.08.2034"
+    },
+    {
+      "id": 30,
+      "box": [
+        648,
+        972,
+        414,
+        31
+      ],
+      "text": "Pasportu verən orqan/Issuing authority"
+    },
+    {
+      "id": 31,
+      "box": [
+        656,
+        1009.1,
+        509,
+        52.9
+      ],
+      "text": "DAXILI İŞLƏR NAZIRLIYI"
+    },
+    {
+      "id": 32,
+      "box": [
+        656,
+        1083,
+        714,
+        32
+      ],
+      "text": "MINISTRY OF INTERNAL AFFAIRS"
+    }
+  ],
+  "relations": [
+    {
+      "labels": [
+        4
+      ],
+      "values": [
+        7
+      ]
+    },
+    {
+      "labels": [
+        5
+      ],
+      "values": [
+        8
+      ]
+    },
+    {
+      "labels": [
+        6
+      ],
+      "values": [
+        9
+      ]
+    },
+    {
+      "labels": [
+        10
+      ],
+      "values": [
+        11,
+        12
+      ]
+    },
+    {
+      "labels": [
+        13
+      ],
+      "values": [
+        14,
+        15
+      ]
+    },
+    {
+      "labels": [
+        16
+      ],
+      "values": [
+        17
+      ]
+    },
+    {
+      "labels": [
+        18
+      ],
+      "values": [
+        19
+      ]
+    },
+    {
+      "labels": [
+        20
+      ],
+      "values": [
+        21
+      ]
+    },
+    {
+      "labels": [
+        22
+      ],
+      "values": [
+        23
+      ]
+    },
+    {
+      "labels": [
+        24
+      ],
+      "values": [
+        25
+      ]
+    },
+    {
+      "labels": [
+        26
+      ],
+      "values": [
+        27
+      ]
+    },
+    {
+      "labels": [
+        28
+      ],
+      "values": [
+        29
+      ]
+    },
+    {
+      "labels": [
+        30
+      ],
+      "values": [
+        31,
+        32
+      ]
+    }
+  ],
+  "image": {
+    "width": 2167,
+    "height": 1525
+  }
+}

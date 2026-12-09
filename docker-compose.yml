@@ -1,0 +1,39 @@
+# Local test of the baseline submission, as the evaluation runs it: the API container
+# on a network with no internet, and the evaluation worker sending it images.
+#
+#   ./test_docker_image.sh
+#
+# Images come from SAMPLES_IMAGES (default ./samples/images); with ground truth
+# in SAMPLES_GT (default ./samples/gt, competition layout) the answers are
+# scored too. GPU_ID picks the GPU (default 0; docker-compose.gpu.yml), or
+# GPU_ID=none runs the API without one; KVREL_GPU_MEMORY_UTILIZATION sets
+# vLLM's share of its memory (default 0.80; raise it on a GPU under 12 GB).
+services:
+  api:
+    build: .
+    mem_limit: 32g
+    shm_size: 2g
+    networks: [no-internet]
+    environment:
+      KVREL_GPU_MEMORY_UTILIZATION: ${KVREL_GPU_MEMORY_UTILIZATION:-0.80}
+
+  worker:
+    build:
+      context: .
+      dockerfile: docker/worker.Dockerfile
+    depends_on: [api]
+    user: "${UID_GID:-0:0}"
+    environment:
+      API: http://api:8001
+      SCORE: full
+      ONLY_WITH_GT: ${ONLY_WITH_GT:-0}
+      CONCURRENCY: ${CONCURRENCY:-8}
+    volumes:
+      - ${SAMPLES_IMAGES:-./samples/images}:/data/images:ro
+      - ${SAMPLES_GT:-./samples/gt}:/data/gt:ro
+      - ${WORKER_OUT:-./worker_out}:/work
+    networks: [no-internet]
+
+networks:
+  no-internet:
+    internal: true
