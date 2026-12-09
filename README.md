@@ -288,13 +288,9 @@ network, the evaluation worker, the official scorer).
 
 **Reference score** (pseudo-test, 400 documents):
 
-| template | R | exact_f1 | detection | reading | reading_nfc | reading_nfc_nodiac |
-|---|---|---|---|---|---|---|
-| `alb` | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
-| `az` | 0.48 | 0.48 | 0.80 | 0.59 | 0.59 | 0.59 |
-| `fin` | 0.18 | 0.06 | 0.82 | 0.70 | 0.70 | 0.70 |
-| `wv` | 0.12 | 0.12 | 0.54 | 0.32 | 0.32 | 0.32 |
-| **overall** | **0.44** | **0.41** | **0.79** | **0.65** | **0.65** | **0.65** |
+| R | exact_f1 | detection | reading | reading_nfc | reading_nfc_nodiac |
+|---|---|---|---|---|---|
+| 0.44 | 0.41 | 0.79 | 0.65 | 0.65 | 0.65 |
 
 The model's cross-validation score on the training set (templates held out) is
 R 0.46 (`relation_model/meta.json`).
